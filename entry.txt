@@ -1,0 +1,1 @@
+BUG-991: 'On my way' triggers while still in towel at 8:03. ETA remains fictional.
